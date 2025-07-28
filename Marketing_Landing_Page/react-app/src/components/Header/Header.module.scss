@@ -1,0 +1,7 @@
+@import "../../scss/mixins";
+
+.header{
+    @include desktop{
+        padding: 16px 112px 0px 112px;
+    }
+}

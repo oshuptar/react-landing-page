@@ -1,0 +1,35 @@
+.button
+{
+    border-radius: 8px;
+    border-width: 0.5px;
+}
+
+.small
+{
+    width: 121px;
+    height: 44px;
+}
+
+.large{
+    width: 175.5px;
+    height: 60px;
+}
+
+.primary{
+    background-color: var(--button-primary-color);
+    color: var(--text-secondary-color);
+}
+
+.primary:hover
+{
+    background-color: var(--button-primary-hover-color);
+}
+
+.secondary{
+    background-color: var(--button-secondary-color);
+    color: var(--text-primary-color)
+}
+
+.secondary:hover{
+    background-color: var(--button-secondary-hover-color);
+}

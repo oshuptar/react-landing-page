@@ -1,0 +1,14 @@
+@import "../../scss/mixins";
+.action-buttons{
+    @include flex(row, nowrap);
+}
+
+.small
+{
+    gap: 16px;
+}
+
+.large
+{
+    gap: 32px;
+}

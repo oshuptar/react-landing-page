@@ -1,0 +1,11 @@
+@import "./scss/mixins";
+
+#header-content {
+  @include desktop {
+    width: 100%;
+    @include flex(row, nowrap);
+    justify-content: space-between;
+    gap: 96px;
+    padding: 12px 0px;
+  }
+}

@@ -1,0 +1,9 @@
+@import "../../scss/mixins";
+
+.nav{
+    @include desktop{
+        @include flex(row, nowrap);
+        gap: 32px;
+        justify-content: left;
+    }
+}

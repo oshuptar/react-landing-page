@@ -1,35 +1,39 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import "./App.scss";
+import "./scss/main.scss";
+import Header from "./components/Header/Header";
+import NavBar from "./components/NavBar/NavBar";
+import Logo from "./components/Logo/Logo";
+import type { NavItem } from "./components/NavBar/NavBar.props";
+import ActionButtons from "./components/ActionButtons/ActionButtons";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const links: NavItem[] = [
+    { label: "Home", ref: "#" },
+    { label: "Features", ref: "" },
+    { label: "Pricing", ref: "" },
+    { label: "About Us", ref: "" },
+    { label: "Contact", ref: "" },
+  ];
 
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+      <Header>
+        <div id="header-content">
+          <Logo></Logo>
+          <NavBar>
+            {links.map((item) => (
+              <a key={item.label} href={item.ref}>
+                {item.label}
+              </a>
+            ))}
+          </NavBar>
+          <ActionButtons size="small"></ActionButtons>
+        </div>
+      </Header>
+      <main></main>
+      <footer></footer>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
