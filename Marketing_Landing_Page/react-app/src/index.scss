@@ -35,11 +35,14 @@
 
 * {
   font-family: var(--font);
+  box-sizing: border-box;
 }
 
 html,
 body {
   background-image: var(--theme-color);
+  padding: 0px;
+  margin: 0px;
 }
 
 a {

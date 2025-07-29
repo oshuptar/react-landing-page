@@ -1,0 +1,28 @@
+@import "../../scss//main.scss";
+
+.heading-card{
+    @include flex(column, nowrap);
+    gap: 64px;
+    width: 40%;
+}
+
+.caption {
+    @include flex(column, nowrap);
+    gap: 24px;
+    justify-content: left;
+}
+
+.heading{
+    @include heading;
+    text-align: left;
+    text-wrap: wrap;
+    color: var(--neutral-900);
+    text-shadow: 0px 4px 4px rgba(0,0,0,0.25);
+    margin: 0px;
+}
+
+.subheading{
+    @include regular-text;
+    color: var(--neutral-600);
+    margin: 0px;
+}

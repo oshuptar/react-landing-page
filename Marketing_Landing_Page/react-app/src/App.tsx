@@ -6,6 +6,9 @@ import Logo from "./components/Logo/Logo";
 import type { NavItem } from "./components/NavBar/NavBar.props";
 import ActionButtons from "./components/ActionButtons/ActionButtons";
 import Content from "./components/Content/Content";
+import HeroSection from "./components/HeroSection/HeroSection";
+import Image from "./components/Image/Image";
+import HeadingCard from "./components/HeadingCard/HeadingCard";
 
 function App() {
   const links: NavItem[] = [
@@ -32,7 +35,10 @@ function App() {
         </div>
       </Header>
       <Content>
-        <main></main>
+        <HeroSection>
+          <HeadingCard></HeadingCard>
+          <Image source="./public/Hero.jpg" text="Hero image"></Image>
+        </HeroSection>
         <footer></footer>
       </Content>
     </>
