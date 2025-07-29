@@ -5,20 +5,21 @@ import NavBar from "./components/NavBar/NavBar";
 import Logo from "./components/Logo/Logo";
 import type { NavItem } from "./components/NavBar/NavBar.props";
 import ActionButtons from "./components/ActionButtons/ActionButtons";
+import Content from "./components/Content/Content";
 
 function App() {
   const links: NavItem[] = [
     { label: "Home", ref: "#" },
-    { label: "Features", ref: "" },
-    { label: "Pricing", ref: "" },
-    { label: "About Us", ref: "" },
-    { label: "Contact", ref: "" },
+    { label: "Features", ref: "#" },
+    { label: "Pricing", ref: "#" },
+    { label: "About Us", ref: "#" },
+    { label: "Contact", ref: "#" },
   ];
 
   return (
     <>
       <Header>
-        <div id="header-content">
+        <div className="header-content">
           <Logo></Logo>
           <NavBar>
             {links.map((item) => (
@@ -30,8 +31,10 @@ function App() {
           <ActionButtons size="small"></ActionButtons>
         </div>
       </Header>
-      <main></main>
-      <footer></footer>
+      <Content>
+        <main></main>
+        <footer></footer>
+      </Content>
     </>
   );
 }

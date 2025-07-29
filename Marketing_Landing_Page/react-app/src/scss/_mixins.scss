@@ -19,10 +19,47 @@
     flex-wrap: $wrap;
 };
 
-@mixin text-style($weight, $style, $size, $line-height)
+@mixin heading
 {
-    font-weight: $weight;
-    font-style: $style;
-    font-size: $size;
-    line-height: $line-height;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 60px;
+    line-height: 60px;
+};
+
+@mixin subheading
+{
+    font-weight: 500;
+    font-style: normal;
+    font-size: 48px;
+    line-height: 48px;
+};
+
+@mixin caption
+{
+    font-weight: 500;
+    font-style: normal;
+    font-size: 36px;
+    line-height: 40px;
+};
+
+@mixin small-text
+{
+    font-weight: 400;
+    font-style: normal;
+    font-size: 16px;
+    line-height: 24px;
+};
+
+@mixin regular-text
+{
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    line-height: 28px;
+};
+
+@mixin focus-shadow{
+    box-shadow: 0px 0px 0px 4px rgba(68, 76, 231, 0.12);
+    border-radius: 4px;
 }
