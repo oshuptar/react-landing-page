@@ -1,0 +1,35 @@
+@import "../../scss/main.scss";
+
+.logo-marquee{
+    @include flex(column, nowrap);
+    padding: 96px 0px;
+    align-items: center;
+    gap: 32px;
+}
+
+.logo-wrapper{
+    @include flex(row, nowrap);
+    width: 100%;
+    overflow: hidden;
+    justify-content: right;
+}
+
+.logo-section{
+    display: inline-block;
+    @include flex(row, nowrap);
+    animation: scroll-right 40s linear infinite;
+    gap: 56px;
+    margin: 0px 56px 0px 0px;
+}
+
+.heading{
+    @include small-text;
+    color: var(--neutral-600);
+    margin: 0px;
+}
+
+@keyframes scroll-right {
+    100% {
+        transform: translateX(50%);
+    }
+}

@@ -9,6 +9,7 @@ import Content from "./components/Content/Content";
 import HeroSection from "./components/HeroSection/HeroSection";
 import Image from "./components/Image/Image";
 import HeadingCard from "./components/HeadingCard/HeadingCard";
+import LogoMarquee from "./components/LogoMarquee/LogoMarquee";
 
 function App() {
   const links: NavItem[] = [
@@ -37,8 +38,13 @@ function App() {
       <Content>
         <HeroSection>
           <HeadingCard></HeadingCard>
-          <Image source="./public/Hero.jpg" text="Hero image"></Image>
+          <Image
+            source="./public/Hero.jpg"
+            text="Hero image"
+            className="resizable-image"
+          ></Image>
         </HeroSection>
+        <LogoMarquee text="Used by teams that you love"></LogoMarquee>
         <footer></footer>
       </Content>
     </>
