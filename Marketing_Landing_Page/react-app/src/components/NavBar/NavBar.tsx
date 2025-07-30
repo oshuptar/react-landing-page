@@ -1,10 +1,26 @@
-import type { NavBarProps } from "./NavBar.props";
 import styles from "./NavBar.module.scss";
 
-function NavBar({ children, ...props }: NavBarProps) {
+interface NavItem {
+  label: string;
+  ref: string;
+}
+
+function NavBar() {
+  const links: NavItem[] = [
+    { label: "Home", ref: "#" },
+    { label: "Features", ref: "#" },
+    { label: "Pricing", ref: "#" },
+    { label: "About Us", ref: "#" },
+    { label: "Contact", ref: "#" },
+  ];
+
   return (
-    <nav {...props} className={styles.nav}>
-      {children}
+    <nav className={styles.nav}>
+      {links.map((item) => (
+        <a key={item.label} href={item.ref} className={styles["a"]}>
+          {item.label}
+        </a>
+      ))}
     </nav>
   );
 }

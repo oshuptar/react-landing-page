@@ -1,17 +1,20 @@
 import Image from "../Image/Image";
-import type { LogoMarqueeProps } from "./LogoMarquee.props";
 import styles from "./LogoMarquee.module.scss";
+
+interface LogoMarqueeProps {
+  text: string;
+}
 
 function LogoMarquee({ text }: LogoMarqueeProps) {
   let list = [
-    { src: "AirCar.svg", alt: "Air Car Logo" },
-    { src: "BitterFly.svg", alt: "BitterFly Logo" },
-    { src: "Diamond.svg", alt: "Diamond Logo" },
-    { src: "MakroHard.svg", alt: "Makro Hard Logo" },
-    { src: "Robinwood.svg", alt: "Robinwood Logo" },
-    { src: "Swapdo.svg", alt: "Swapdo Logo" },
-    { src: "WanNain.svg", alt: "Wan Nain Logo" },
-    { src: "Wirang.svg", alt: "Wirang Logo" },
+    { src: "/logos/air-car.svg", alt: "Air Car Logo" },
+    { src: "/logos/bitter-fly.svg", alt: "BitterFly Logo" },
+    { src: "/logos/diamond.svg", alt: "Diamond Logo" },
+    { src: "/logos/makro-hard.svg", alt: "Makro Hard Logo" },
+    { src: "/logos/robinwood.svg", alt: "Robinwood Logo" },
+    { src: "/logos/swapdo.svg", alt: "Swapdo Logo" },
+    { src: "/logos/wan-nain.svg", alt: "Wan Nain Logo" },
+    { src: "/logos/wirang.svg", alt: "Wirang Logo" },
   ];
 
   list = [...list, ...list];

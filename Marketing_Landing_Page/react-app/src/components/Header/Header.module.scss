@@ -1,4 +1,4 @@
-@import "../../scss/mixins";
+@import "../../scss/main";
 
 .header{
     @include flex(row, nowrap);
@@ -6,5 +6,16 @@
     width: 100%;
     @include desktop{
         padding: 16px 112px 0px 112px;
+    }
+}
+
+.header-content {
+    @include desktop {
+        width: 100%;
+        @include flex(row, nowrap);
+        justify-content: space-between;
+        gap: 96px;
+        padding: 12px 0px;
+        align-items: center;
     }
 }

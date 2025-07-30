@@ -1,6 +1,12 @@
-import type { ButtonProps } from "./Buttons.props";
+import type { HTMLAttributes } from "react";
 import cn from "classnames";
 import styles from "./Button.module.scss";
+
+interface ButtonProps extends HTMLAttributes<HTMLButtonElement> {
+  size: "small" | "large";
+  isPrimary?: boolean;
+  children: string;
+}
 
 function Button({
   size,

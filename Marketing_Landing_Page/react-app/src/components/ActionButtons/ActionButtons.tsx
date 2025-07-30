@@ -1,7 +1,10 @@
-import type { ActionButtonsProps } from "./ActionButtons.props";
 import Button from "../Button/Button";
 import styles from "./ActionButtons.module.scss";
 import cn from "classnames";
+
+interface ActionButtonsProps {
+  size: "large" | "small";
+}
 
 function ActionButtons({ size }: ActionButtonsProps) {
   return (

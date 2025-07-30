@@ -7,3 +7,27 @@
         justify-content: left;
     }
 }
+
+.a {
+    @include small-text;
+    text-decoration: none;
+    color: var(--neutral-600);
+    transition: color 0.5s ease;
+    padding: 0px 2px;
+}
+
+.a:hover {
+    color: var(--neutral-900);
+    transition: color 0.5s ease;
+}
+
+.a:focus,
+.a:focus-visible {
+    outline: none;
+    color: var(--neutral-900);
+    @include focus-shadow;
+}
+
+.a:disabled {
+    color: var(--neutal-400);
+}

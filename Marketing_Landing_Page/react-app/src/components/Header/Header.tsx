@@ -1,10 +1,16 @@
-import type { HeaderProps } from "./Header.props";
 import styles from "./Header.module.scss";
+import NavBar from "../../components/NavBar/NavBar";
+import Logo from "../../components/Logo/Logo";
+import ActionButtons from "../../components/ActionButtons/ActionButtons";
 
-function Header({ children, ...props }: HeaderProps) {
+function Header() {
   return (
-    <header {...props} className={styles.header}>
-      {children}
+    <header className={styles.header}>
+      <div className={styles["header-content"]}>
+        <Logo></Logo>
+        <NavBar></NavBar>
+        <ActionButtons size="small"></ActionButtons>
+      </div>
     </header>
   );
 }

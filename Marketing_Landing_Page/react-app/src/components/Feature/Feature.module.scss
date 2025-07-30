@@ -1,0 +1,86 @@
+@import "../../scss/main";
+
+.flex-style {
+    @include flex(row, nowrap);
+    justify-content: center;
+    gap: 32px;
+}
+
+.flex-reversed {
+    @include flex(row-reverse, nowrap);
+}
+
+.grid-style {
+    display: grid;
+    gap: 32px;
+    justify-content: center;
+    @include desktop{
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.feature-section-wrapper{
+    @include flex(column, nowrap);
+    align-items: center;
+    gap: 64px;
+    padding: 96px;
+}
+
+.feature-wrapper{
+    @include flex(column, nowrap);
+    align-items: baseline;
+    gap: 40px;
+    max-width: 50%;
+}
+
+.heading-style{
+    @include flex(column, nowrap);
+    align-items: center;
+    gap: 20px;
+}
+
+.top-heading-style{
+    @include flex(column, nowrap);
+    align-items: center;
+    gap: 8px;
+}
+
+
+.resizable-image{
+    border-radius: 8px;
+    max-width: 100%;
+    height: auto;
+}
+
+.p{
+    margin: 0px;
+    text-wrap: wrap;
+}
+
+.h3{
+    margin: 0px;
+    @include subheading;
+    font-weight: 600;
+    color: var(--neutal-900);
+    text-wrap: wrap;
+    text-align: center
+}
+
+.p-top-heading{
+    @include small-text;
+    font-weight: 600;
+    color: var(--indigo-700);
+    text-wrap: wrap;
+    text-align: center
+}
+
+.p-subheading{
+    @include regular-text;
+    color: var(--neutral-600);
+    text-wrap: wrap;
+    text-align: center;
+}
+
+.image-wrapper{
+    max-width: 50%;
+}

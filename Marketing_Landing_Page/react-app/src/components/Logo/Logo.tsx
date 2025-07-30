@@ -3,7 +3,7 @@ import Image from "../Image/Image";
 function Logo() {
   return (
     <a href="/">
-      <Image source="../../public/Logo.svg" text="Logo"></Image>
+      <Image source="/logos/main-logo.svg" text="Logo"></Image>
     </a>
   );
 }
