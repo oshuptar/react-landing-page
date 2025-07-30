@@ -1,26 +1,41 @@
 @import "../../scss/main";
 
 .flex-style {
-    @include flex(row, nowrap);
     justify-content: center;
     gap: 32px;
+
+    @include flex(column, nowrap);
+
+    @include desktop{
+        @include flex(row, nowrap);
+    }
 }
 
 .flex-reversed {
-    @include flex(row-reverse, nowrap);
+    @include flex(column-reverse, nowrap);
+
+    @include desktop{
+        @include flex(row-reverse, nowrap);
+    }
 }
 
 .grid-style {
     display: grid;
     gap: 32px;
     justify-content: center;
+    grid-template-columns: repeat(1, 1fr);
+
     @include desktop{
         grid-template-columns: repeat(3, 1fr);
+    }
+    @include tablet{
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
 .feature-section-wrapper{
     @include flex(column, nowrap);
+
     align-items: center;
     gap: 64px;
     padding: 96px;
@@ -30,7 +45,10 @@
     @include flex(column, nowrap);
     align-items: baseline;
     gap: 40px;
-    max-width: 50%;
+
+    @include desktop{
+        max-width: 50%;
+    }
 }
 
 .heading-style{
@@ -48,7 +66,7 @@
 
 .resizable-image{
     border-radius: 8px;
-    max-width: 100%;
+    width: 100%;
     height: auto;
 }
 
@@ -58,8 +76,8 @@
 }
 
 .h3{
-    margin: 0px;
     @include subheading;
+    margin: 0px;
     font-weight: 600;
     color: var(--neutal-900);
     text-wrap: wrap;
@@ -82,5 +100,7 @@
 }
 
 .image-wrapper{
-    max-width: 50%;
+    @include desktop{
+        max-width: 50%;
+    }
 }

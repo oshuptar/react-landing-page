@@ -37,7 +37,13 @@ function FeatureCard({
         >
           {heading}
         </h4>
-        <p className={styles["p"]}>{text}</p>
+        <p
+          className={cn(styles["p"], {
+            [styles["p-centered"]]: displayDirection === "column",
+          })}
+        >
+          {text}
+        </p>
       </div>
     </div>
   );
