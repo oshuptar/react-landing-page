@@ -9,9 +9,9 @@ interface ActionButtonsProps {
 function ActionButtons({ size }: ActionButtonsProps) {
   return (
     <div
-      className={cn(styles["action-buttons"], {
-        [styles["small"]]: size === "small",
-        [styles["large"]]: size === "large",
+      className={cn(styles.actionButtons, {
+        [styles.small]: size === "small",
+        [styles.large]: size === "large",
       })}
     >
       <Button isPrimary={false} size={size}>

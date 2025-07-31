@@ -1,50 +1,51 @@
 @import "../../scss/main.scss";
 
-.row-flex{
+.rowFlex{
     @include flex(row, nowrap);
     gap: 20px;
 }
 
-.column-flex{
+.columnFlex{
     @include flex(column, nowrap);
     gap: 20px;
     align-items: center;
 
 }
 
-.column-caption-style{
+.columnCaption{
     align-items: center;
 }
 
-.row-caption-style {
+.rowCaption {
     @include flex(column, nowrap);
     gap: 8px;
     text-wrap: wrap;
     justify-content: baseline;
 }
 
-.icon-wrapper{
+.iconWrapper{
     @include icon-wrapper
 }
 
-.h4{
+.title{
     margin: 0px;
     @include regular-text;
     font-weight: 600;
     text-wrap: wrap;
+
+    &.bold {
+            font-size: 20px;
+        }
 }
 
-.h4-bold{
-    font-size: 20px;
-}
-
-.p{
+.paragraph{
     margin: 0px;
     @include small-text;
     color: var(--neutral-600);
     text-wrap: wrap;
+
+    &.centered {
+            text-align: center;
+        }
 }
 
-.p-centered{
-    text-align: center;
-}

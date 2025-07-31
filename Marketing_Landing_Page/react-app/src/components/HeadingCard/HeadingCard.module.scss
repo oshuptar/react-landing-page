@@ -1,9 +1,13 @@
 @import "../../scss//main.scss";
 
-.heading-card{
+.headingCard{
     @include flex(column, nowrap);
     gap: 64px;
-    width: 40%;
+    width: 100%;
+
+    @include desktop{
+        width: 40%;
+    }
 }
 
 .caption {

@@ -4,13 +4,13 @@ import HeadingCard from "../../components/HeadingCard/HeadingCard";
 
 function HeroSection() {
   return (
-    <section className={styles["hero-section"]}>
+    <section className={styles.heroSection}>
       <HeadingCard></HeadingCard>
-      <div className={styles["image-wrapper"]}>
+      <div className={styles.imageWrapper}>
         <Image
           source="/photos/hero-photo.jpg"
           text="Hero image"
-          className={styles["resizable-image"]}
+          className={styles.resizableImage}
         ></Image>
       </div>
     </section>

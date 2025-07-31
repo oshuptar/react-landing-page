@@ -17,11 +17,11 @@ function Button({
 }: ButtonProps) {
   return (
     <button
-      className={cn(styles["button"], className, {
-        [styles["small"]]: size === "small",
-        [styles["large"]]: size === "large",
-        [styles["primary"]]: isPrimary,
-        [styles["secondary"]]: !isPrimary,
+      className={cn(styles.button, className, {
+        [styles.small]: size === "small",
+        [styles.large]: size === "large",
+        [styles.primary]: isPrimary,
+        [styles.secondary]: !isPrimary,
       })}
       {...props}
     >

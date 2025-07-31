@@ -6,7 +6,7 @@ import ActionButtons from "../../components/ActionButtons/ActionButtons";
 function Header() {
   return (
     <header className={styles.header}>
-      <div className={styles["header-content"]}>
+      <div className={styles.headerContent}>
         <Logo></Logo>
         <NavBar></NavBar>
         <ActionButtons size="small"></ActionButtons>

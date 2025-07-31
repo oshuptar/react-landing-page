@@ -27,29 +27,24 @@ function Feature({
   cards,
 }: FeatureProps) {
   return (
-    <section className={styles["feature-section-wrapper"]}>
-      <div className={styles["heading-style"]}>
-        <div className={styles["top-heading-style"]}>
-          <p className={styles["p-top-heading"]}>{headingData.caption}</p>
-          <h3 className={styles["h3"]}>{headingData.heading}</h3>
+    <section className={styles.sectionWrapper}>
+      <div className={styles.header}>
+        <div className={styles.title}>
+          <p className={styles.topHeading}>{headingData.caption}</p>
+          <h3 className={styles.heading}>{headingData.heading}</h3>
         </div>
-        <p className={styles["p-subheading"]}>{headingData.subheading}</p>
+        <p className={styles.subHeading}>{headingData.subheading}</p>
       </div>
       <div
         className={cn({
-          [styles["grid-style"]]: type === "grid-feature",
-          [styles["flex-style"]]: type === "image-feature",
-          [styles["flex-reversed"]]: isReversed,
+          [styles.grid]: type === "grid-feature",
+          [styles.flex]: type === "image-feature",
+          [styles.reversed]: isReversed,
         })}
       >
         {type === "image-feature" && (
           <>
-            <div
-              className={cn(styles["feature-wrapper"], {
-                [styles["feature-wrapper-width-constraint"]]:
-                  type === "image-feature",
-              })}
-            >
+            <div className={cn(styles.cardsWrapper)}>
               {cards?.map((item, index) => (
                 <FeatureCard
                   key={index}
@@ -60,11 +55,11 @@ function Feature({
                 ></FeatureCard>
               ))}
             </div>
-            <div className={styles["image-wrapper"]}>
+            <div className={styles.imageWrapper}>
               <Image
                 source={imageData?.source ?? ""}
                 text={imageData?.text ?? ""}
-                className={styles["resizable-image"]}
+                className={styles.resizableImage}
               ></Image>
             </div>
           </>

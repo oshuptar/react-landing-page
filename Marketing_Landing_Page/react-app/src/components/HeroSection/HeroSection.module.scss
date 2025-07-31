@@ -1,18 +1,25 @@
 @import "../../scss/main.scss";
 
-.hero-section{
-    @include flex(row, nowrap);
-    padding: 96px;
+.heroSection{
+    @include flex(column, nowrap);
+    padding: 64px 16px;
+    @include desktop{
+        @include flex(row, nowrap);
+        padding: 96px;
+    }
     gap: 32px;
     justify-content: center;
     align-items: center;
 }
 
-.image-wrapper{
-    max-width: 60%;
+.imageWrapper{
+    width: 100%;
+    @include desktop{
+        max-width: 60%;
+    }
 }
 
-.resizable-image{
-    max-width: 100%;
+.resizableImage{
+    width: 100%;
     height: auto;
 }

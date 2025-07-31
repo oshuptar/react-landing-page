@@ -1,4 +1,8 @@
-import type { FooterProps } from "./Footer.props";
+import type { ReactNode } from "react";
+
+interface FooterProps {
+  children: ReactNode;
+}
 
 function Footer({ children }: FooterProps) {
   return <footer>{children}</footer>;

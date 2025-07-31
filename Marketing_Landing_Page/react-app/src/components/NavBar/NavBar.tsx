@@ -15,9 +15,9 @@ function NavBar() {
   ];
 
   return (
-    <nav className={styles.nav}>
+    <nav className={styles.navBar}>
       {links.map((item) => (
-        <a key={item.label} href={item.ref} className={styles["a"]}>
+        <a key={item.label} href={item.ref} className={styles.link}>
           {item.label}
         </a>
       ))}

@@ -1,6 +1,6 @@
 @import "../../scss/main.scss";
 
-.content{
+.contentWrapper{
     @include flex(column, nowrap);
     background-color: var(--white);
     margin: 16px;

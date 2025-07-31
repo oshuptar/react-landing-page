@@ -1,12 +1,12 @@
-import type { ReactNode } from "react";
 import styles from "./Content.module.scss";
+import type { ReactNode } from "react";
 
 interface ContentProps {
   children: ReactNode;
 }
 
 function Content({ children }: ContentProps) {
-  return <main className={styles["content"]}>{children}</main>;
+  return <main className={styles.contentWrapper}>{children}</main>;
 }
 
 export default Content;

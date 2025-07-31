@@ -1,8 +1,9 @@
 @import "../../scss/main";
 
-.flex-style {
-    justify-content: center;
+.flex {
     gap: 32px;
+    justify-content: center;
+    width: 100%;
 
     @include flex(column, nowrap);
 
@@ -11,7 +12,7 @@
     }
 }
 
-.flex-reversed {
+.reversed {
     @include flex(column-reverse, nowrap);
 
     @include desktop{
@@ -19,29 +20,34 @@
     }
 }
 
-.grid-style {
+.grid {
     display: grid;
     gap: 32px;
     justify-content: center;
     grid-template-columns: repeat(1, 1fr);
 
-    @include desktop{
-        grid-template-columns: repeat(3, 1fr);
-    }
     @include tablet{
         grid-template-columns: repeat(2, 1fr);
     }
+
+    @include desktop {
+        grid-template-columns: repeat(3, 1fr);
+    }
 }
 
-.feature-section-wrapper{
+.sectionWrapper{
     @include flex(column, nowrap);
 
     align-items: center;
     gap: 64px;
-    padding: 96px;
+    padding: 64px 16px;
+
+    @include desktop{
+        padding: 96px;
+    }
 }
 
-.feature-wrapper{
+.cardsWrapper{
     @include flex(column, nowrap);
     align-items: baseline;
     gap: 40px;
@@ -51,31 +57,27 @@
     }
 }
 
-.heading-style{
+.header{
     @include flex(column, nowrap);
     align-items: center;
     gap: 20px;
 }
 
-.top-heading-style{
+.title{
     @include flex(column, nowrap);
     align-items: center;
     gap: 8px;
 }
 
 
-.resizable-image{
+.resizableImage{
     border-radius: 8px;
     width: 100%;
     height: auto;
 }
 
-.p{
-    margin: 0px;
-    text-wrap: wrap;
-}
 
-.h3{
+.heading{
     @include subheading;
     margin: 0px;
     font-weight: 600;
@@ -84,22 +86,24 @@
     text-align: center
 }
 
-.p-top-heading{
+.topHeading{
     @include small-text;
     font-weight: 600;
     color: var(--indigo-700);
     text-wrap: wrap;
-    text-align: center
+    text-align: center;
+    margin: 0px;
 }
 
-.p-subheading{
+.subHeading{
     @include regular-text;
     color: var(--neutral-600);
     text-wrap: wrap;
     text-align: center;
 }
 
-.image-wrapper{
+.imageWrapper{
+    width: 100%;
     @include desktop{
         max-width: 50%;
     }

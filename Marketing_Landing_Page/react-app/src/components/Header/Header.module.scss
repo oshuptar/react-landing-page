@@ -9,7 +9,7 @@
     }
 }
 
-.header-content {
+.headerContent {
     @include desktop {
         width: 100%;
         @include flex(row, nowrap);

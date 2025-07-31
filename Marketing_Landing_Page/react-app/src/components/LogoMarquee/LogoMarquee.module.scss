@@ -1,20 +1,23 @@
 @import "../../scss/main.scss";
 
-.logo-marquee{
+.logoMarquee{
     @include flex(column, nowrap);
-    padding: 96px 0px;
+    padding: 64px 0px;
+    @include desktop{
+        padding: 96px 0px;
+    }
     align-items: center;
     gap: 32px;
 }
 
-.logo-wrapper{
+.logoWrapper{
     @include flex(row, nowrap);
     width: 100%;
     overflow: hidden;
     justify-content: right;
 }
 
-.logo-section{
+.logoSection{
     display: inline-block;
     @include flex(row, nowrap);
     animation: scroll-right 40s linear infinite;

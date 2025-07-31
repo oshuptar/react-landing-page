@@ -14,7 +14,7 @@ function App() {
       <Header></Header>
       <Content>
         <HeroSection></HeroSection>
-        <LogoMarquee text="Used by teams that you love"></LogoMarquee>
+        <LogoMarquee></LogoMarquee>
         <Feature
           type={feature1.type}
           isReversed={feature1.isReversed}
@@ -36,7 +36,9 @@ function App() {
           imageData={feature3.imageData}
         ></Feature>
       </Content>
-      <Footer></Footer>
+      <Footer>
+        <></>
+      </Footer>
     </>
   );
 }

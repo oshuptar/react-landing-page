@@ -1,6 +1,6 @@
 @import "../../scss/mixins";
 
-.nav{
+.navBar{
     @include desktop{
         @include flex(row, nowrap);
         gap: 32px;
@@ -8,26 +8,32 @@
     }
 }
 
-.a {
+.link {
     @include small-text;
     text-decoration: none;
     color: var(--neutral-600);
     transition: color 0.5s ease;
     padding: 0px 2px;
-}
 
-.a:hover {
-    color: var(--neutral-900);
-    transition: color 0.5s ease;
-}
+    &:hover {
+            color: var(--neutral-900);
+            transition: color 0.5s ease;
+    }
 
-.a:focus,
-.a:focus-visible {
-    outline: none;
-    color: var(--neutral-900);
-    @include focus-shadow;
-}
+    &:hover {
+            color: var(--neutral-900);
+            transition: color 0.5s ease;
+        }
+    
+    &:focus,
+    &:focus-visible {
+            outline: none;
+            color: var(--neutral-900);
+            @include focus-shadow;
+        }
+    
+    &:disabled {
+            color: var(--neutal-400);
+        }
 
-.a:disabled {
-    color: var(--neutal-400);
 }

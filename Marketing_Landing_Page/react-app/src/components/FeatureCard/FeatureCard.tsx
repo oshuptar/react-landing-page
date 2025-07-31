@@ -18,28 +18,28 @@ function FeatureCard({
   return (
     <div
       className={cn({
-        [styles["row-flex"]]: displayDirection === "row",
-        [styles["column-flex"]]: displayDirection === "column",
+        [styles.rowFlex]: displayDirection === "row",
+        [styles.columnFlex]: displayDirection === "column",
       })}
     >
-      <div className={styles["icon-wrapper"]}>
+      <div className={styles.iconWrapper}>
         <Image source={iconSource} text=""></Image>
       </div>
       <div
-        className={cn(styles["row-caption-style"], {
-          [styles["column-caption-style"]]: displayDirection === "column",
+        className={cn(styles.rowCaption, {
+          [styles.columnCaption]: displayDirection === "column",
         })}
       >
         <h4
-          className={cn(styles["h4"], {
-            [styles["h4-bold"]]: displayDirection === "column",
+          className={cn(styles.title, {
+            [styles.bold]: displayDirection === "column",
           })}
         >
           {heading}
         </h4>
         <p
-          className={cn(styles["p"], {
-            [styles["p-centered"]]: displayDirection === "column",
+          className={cn(styles.paragraph, {
+            [styles.centered]: displayDirection === "column",
           })}
         >
           {text}

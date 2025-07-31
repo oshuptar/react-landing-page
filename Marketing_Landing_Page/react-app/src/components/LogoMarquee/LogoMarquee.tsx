@@ -1,11 +1,7 @@
 import Image from "../Image/Image";
 import styles from "./LogoMarquee.module.scss";
 
-interface LogoMarqueeProps {
-  text: string;
-}
-
-function LogoMarquee({ text }: LogoMarqueeProps) {
+function LogoMarquee() {
   let list = [
     { src: "/logos/air-car.svg", alt: "Air Car Logo" },
     { src: "/logos/bitter-fly.svg", alt: "BitterFly Logo" },
@@ -17,12 +13,14 @@ function LogoMarquee({ text }: LogoMarqueeProps) {
     { src: "/logos/wirang.svg", alt: "Wirang Logo" },
   ];
 
+  const text = "Used by teams that you love";
+
   list = [...list, ...list];
   return (
-    <section className={styles["logo-marquee"]}>
-      <p className={styles["heading"]}>{text}</p>
-      <div className={styles["logo-wrapper"]}>
-        <div className={styles["logo-section"]}>
+    <section className={styles.logoMarquee}>
+      <p className={styles.heading}>{text}</p>
+      <div className={styles.logoWrapper}>
+        <div className={styles.logoSection}>
           {list.map((item) => (
             <Image source={item.src} text={item.alt} key={item.alt}></Image>
           ))}
