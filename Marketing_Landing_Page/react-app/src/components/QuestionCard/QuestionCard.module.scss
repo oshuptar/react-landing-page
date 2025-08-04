@@ -1,0 +1,34 @@
+@import "../../scss/main.scss";
+
+.cardWrapper{
+    @include flex(row, nowrap);
+    width: 100%;
+    justify-content: space-between;
+    align-items: baseline;
+
+    &.expanded{
+        gap: 16px;
+        justify-content: baseline;
+    }
+}
+
+.info{
+    @include flex(column, nowrap);
+    gap: 8px;
+}
+
+.question{
+    @include regular-text;
+    color: var(--neutral-900);
+    font-weight: 500;
+
+    margin: 0px;
+}
+
+.answer{
+    @include small-text;
+    color: var(--neutral-600);
+    font-weight: 400;
+
+    margin: 0px;
+}

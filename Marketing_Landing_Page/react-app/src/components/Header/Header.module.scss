@@ -19,3 +19,17 @@
         align-items: center;
     }
 }
+
+.hamburgerButton {
+    border: none;
+    color: var(--neutral-600);
+
+    @include desktop {
+        display: none;
+    }
+
+    &:focus {
+        @include focus-shadow;
+    }
+}
+

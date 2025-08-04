@@ -4,12 +4,8 @@ import styles from "./Feature.module.scss";
 import cn from "classnames";
 import Image from "../Image/Image";
 import type { ImageProps } from "../Image/Image";
-
-export interface HeadingData {
-  caption: string;
-  heading: string;
-  subheading: string;
-}
+import type { HeadingData } from "../SectionHeader/SectionHeader";
+import SectionHeader from "../SectionHeader/SectionHeader";
 
 export interface FeatureProps {
   type: "grid-feature" | "image-feature";
@@ -28,13 +24,10 @@ function Feature({
 }: FeatureProps) {
   return (
     <section className={styles.sectionWrapper}>
-      <div className={styles.header}>
-        <div className={styles.title}>
-          <p className={styles.topHeading}>{headingData.caption}</p>
-          <h3 className={styles.heading}>{headingData.heading}</h3>
-        </div>
-        <p className={styles.subHeading}>{headingData.subheading}</p>
-      </div>
+      <SectionHeader
+        headingData={headingData}
+        captionVisibility="visible"
+      ></SectionHeader>
       <div
         className={cn({
           [styles.grid]: type === "grid-feature",

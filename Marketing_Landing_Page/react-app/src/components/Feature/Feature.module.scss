@@ -36,15 +36,7 @@
 }
 
 .sectionWrapper{
-    @include flex(column, nowrap);
-
-    align-items: center;
-    gap: 64px;
-    padding: 64px 16px;
-
-    @include desktop{
-        padding: 96px;
-    }
+    @include sectionWrapper
 }
 
 .cardsWrapper{
@@ -57,50 +49,12 @@
     }
 }
 
-.header{
-    @include flex(column, nowrap);
-    align-items: center;
-    gap: 20px;
-}
-
-.title{
-    @include flex(column, nowrap);
-    align-items: center;
-    gap: 8px;
-}
-
-
 .resizableImage{
     border-radius: 8px;
     width: 100%;
     height: auto;
 }
 
-
-.heading{
-    @include subheading;
-    margin: 0px;
-    font-weight: 600;
-    color: var(--neutal-900);
-    text-wrap: wrap;
-    text-align: center
-}
-
-.topHeading{
-    @include small-text;
-    font-weight: 600;
-    color: var(--indigo-700);
-    text-wrap: wrap;
-    text-align: center;
-    margin: 0px;
-}
-
-.subHeading{
-    @include regular-text;
-    color: var(--neutral-600);
-    text-wrap: wrap;
-    text-align: center;
-}
 
 .imageWrapper{
     width: 100%;

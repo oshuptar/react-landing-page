@@ -1,0 +1,23 @@
+@import "../../scss/main.scss";
+
+.sectionWrapper {
+    @include sectionWrapper;
+
+}
+
+.header{
+    @include flex(column, nowrap);
+    gap: 40px;
+    align-items: center;
+}
+
+.cardsWrapper{
+    @include flex(column, nowrap);
+    gap: 32px;
+    width: 100%;
+
+    @include desktop{
+        @include flex(row, nowrap);
+    }
+
+}

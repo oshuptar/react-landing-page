@@ -1,0 +1,6 @@
+@import "../../scss/main.scss";
+
+.buttonWrapper{
+    @include flex(row, nowrap);
+    gap: 32px;
+}

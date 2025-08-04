@@ -4,24 +4,19 @@ import styles from "./Button.module.scss";
 
 interface ButtonProps extends HTMLAttributes<HTMLButtonElement> {
   size: "small" | "large";
-  isPrimary?: boolean;
+  type: "primary" | "secondary" | "tertiary";
   children: string;
 }
 
-function Button({
-  size,
-  isPrimary = true,
-  className,
-  children,
-  ...props
-}: ButtonProps) {
+function Button({ size, type, className, children, ...props }: ButtonProps) {
   return (
     <button
       className={cn(styles.button, className, {
         [styles.small]: size === "small",
         [styles.large]: size === "large",
-        [styles.primary]: isPrimary,
-        [styles.secondary]: !isPrimary,
+        [styles.primary]: type === "primary",
+        [styles.secondary]: type === "secondary",
+        [styles.tertiary]: type === "tertiary",
       })}
       {...props}
     >

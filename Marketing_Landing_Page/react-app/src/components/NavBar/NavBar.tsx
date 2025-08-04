@@ -1,4 +1,5 @@
 import styles from "./NavBar.module.scss";
+import cn from "classnames";
 
 interface NavItem {
   label: string;
@@ -15,7 +16,7 @@ function NavBar() {
   ];
 
   return (
-    <nav className={styles.navBar}>
+    <nav className={cn(styles.navBar)}>
       {links.map((item) => (
         <a key={item.label} href={item.ref} className={styles.link}>
           {item.label}

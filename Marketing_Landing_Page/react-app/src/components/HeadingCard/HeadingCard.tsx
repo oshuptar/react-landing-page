@@ -12,6 +12,7 @@ function HeadingCard() {
         </p>
       </div>
       <ActionButtons size="large"></ActionButtons>
+      <div className={styles.cardsWrapper}></div>
     </section>
   );
 }

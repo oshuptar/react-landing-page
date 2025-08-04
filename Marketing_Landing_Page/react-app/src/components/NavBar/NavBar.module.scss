@@ -6,6 +6,26 @@
         gap: 32px;
         justify-content: left;
     }
+
+    // @include tablet{
+    //     position: absolute;
+    //     width: 100%;
+    //     @include flex(column, nowrap);
+    //     background-color: white;
+    //     align-items: center;
+    //     top: 0px;
+    //     left: 0px;
+    //     z-index: 999;
+        
+    // }
+
+    // &.visible{
+
+    // }
+
+    // &.expandable{
+    //     display: 
+    // }
 }
 
 .link {

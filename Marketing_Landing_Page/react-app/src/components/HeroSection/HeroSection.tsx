@@ -8,7 +8,7 @@ function HeroSection() {
       <HeadingCard></HeadingCard>
       <div className={styles.imageWrapper}>
         <Image
-          source="/photos/hero-photo.jpg"
+          source="/photos/herO.jpg"
           text="Hero image"
           className={styles.resizableImage}
         ></Image>

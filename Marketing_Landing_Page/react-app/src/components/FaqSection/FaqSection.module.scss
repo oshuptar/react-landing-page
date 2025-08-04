@@ -1,0 +1,66 @@
+@import "../../scss/main";
+
+.sectionWrapper{
+    @include sectionWrapper;
+}
+
+.questionsWrapper{
+    width: 100%;
+    @include flex(column, nowrap);
+    gap: 28px;
+}
+
+.contactPrompt{
+    @include flex(column, nowrap);
+    gap: 16px;
+
+    border-radius: 8px;
+    width: 100%;
+    border: 1px solid var(--neutral-200);
+    padding: 32px;
+    @include box-shadow;
+
+    @include desktop{
+        @include flex(row, nowrap);
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    @include tablet{
+        @include flex(row, nowrap);
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+
+.header{
+    @include flex(column, nowrap);
+    gap: 8px;
+}
+
+.heading{
+    margin: 0px;
+    @include regular-text;
+    font-weight: 600;
+}
+
+.subheading{
+    margin: 0px;
+    @include small-text;
+    color: var(--neutral-600)
+}
+
+.link{
+    color: var(--indigo-700)
+}
+
+.button{
+    width: 100%;
+    @include tablet{
+        width: 140px;
+    }
+
+    @include desktop{
+        width: 140px;
+    }
+}

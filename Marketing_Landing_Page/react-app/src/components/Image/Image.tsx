@@ -5,15 +5,8 @@ export interface ImageProps extends HTMLAttributes<HTMLElement> {
   text: string;
 }
 
-function Image({ source, text, className, ...props }: ImageProps) {
-  return (
-    <img
-      src={"../../public" + source}
-      alt={text}
-      className={className}
-      {...props}
-    ></img>
-  );
+function Image({ source, text, ...props }: ImageProps) {
+  return <img src={"../../public" + source} alt={text} {...props}></img>;
 }
 
 export default Image;

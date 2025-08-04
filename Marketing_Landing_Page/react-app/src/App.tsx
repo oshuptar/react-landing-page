@@ -7,6 +7,9 @@ import LogoMarquee from "./components/LogoMarquee/LogoMarquee";
 import Footer from "./components/Footer/Footer";
 import Feature from "./components/Feature/Feature";
 import { feature1, feature2, feature3 } from "./data/FeatureData";
+import { questions } from "./data/FaqData";
+import PricingSection from "./components/PricingSection/PricingSection";
+import FaqSection from "./components/FaqSection/FaqSection";
 
 function App() {
   return (
@@ -35,6 +38,8 @@ function App() {
           cards={feature3.cards}
           imageData={feature3.imageData}
         ></Feature>
+        <PricingSection></PricingSection>
+        <FaqSection questions={questions}></FaqSection>
       </Content>
       <Footer>
         <></>

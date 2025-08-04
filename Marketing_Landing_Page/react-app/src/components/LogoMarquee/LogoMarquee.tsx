@@ -21,8 +21,8 @@ function LogoMarquee() {
       <p className={styles.heading}>{text}</p>
       <div className={styles.logoWrapper}>
         <div className={styles.logoSection}>
-          {list.map((item) => (
-            <Image source={item.src} text={item.alt} key={item.alt}></Image>
+          {list.map((item, index) => (
+            <Image source={item.src} text={item.alt} key={index}></Image>
           ))}
         </div>
       </div>
