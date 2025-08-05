@@ -17,7 +17,9 @@ function TextArea({ placeholder, charLimit, rowNumber }: TextAreaProps) {
     <div>
       <div className={styles.textAreaWrapper}>
         <textarea
-          className={styles.textArea}
+          className={cn(styles.textArea, {
+            [styles.error]: error,
+          })}
           placeholder={placeholder}
           onInvalid={(e) => {
             e.preventDefault();
