@@ -39,7 +39,7 @@ function FaqSection({ questions }: FaqSectionProps) {
               team
             </p>
           </div>
-          <Button size="small" type="primary" className={styles.button}>
+          <Button size="small" buttonType="primary" className={styles.button}>
             Get in touch
           </Button>
         </div>

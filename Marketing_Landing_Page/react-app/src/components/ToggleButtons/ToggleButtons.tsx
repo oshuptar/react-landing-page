@@ -11,7 +11,7 @@ function ToggleButtons({ plan, onClick }: ToggleButtonsProps) {
     <div className={styles.buttonWrapper}>
       <Button
         size="small"
-        type={plan === "monthly" ? "secondary" : "tertiary"}
+        buttonType={plan === "monthly" ? "secondary" : "tertiary"}
         onClick={() => {
           if (plan !== "monthly") onClick("monthly");
         }}
@@ -20,7 +20,7 @@ function ToggleButtons({ plan, onClick }: ToggleButtonsProps) {
       </Button>
       <Button
         size="small"
-        type={plan === "annually" ? "secondary" : "tertiary"}
+        buttonType={plan === "annually" ? "secondary" : "tertiary"}
         onClick={() => {
           if (plan !== "annually") onClick("annually");
         }}

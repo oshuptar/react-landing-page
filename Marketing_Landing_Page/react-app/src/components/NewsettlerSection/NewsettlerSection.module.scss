@@ -1,0 +1,113 @@
+@import "../../scss/main.scss";
+
+.sectionWrapper{
+    padding: 64px 16px;
+    @include flex(column, nowrap);
+    align-items: center;
+    width: 100%;
+    gap: 32px;
+
+    @include desktop {
+        padding: 96px;
+        @include flex(row, nowrap);
+        align-items: center;
+    }
+}
+
+.infoSection{
+    @include flex(column, nowrap);
+    width: 100%;
+    gap: 48px;
+
+    @include desktop {
+        max-width: 50%;
+    }
+}
+
+.header{
+    @include flex(column, nowrap);
+    gap: 32px;
+    align-items: baseline;
+    width: 100%;
+
+    @include tablet {
+            gap: 64px;
+        }
+
+    @include desktop{
+        gap: 64px;
+    }
+}
+
+.heading{
+    @include subheading;
+    font-weight: 600;
+    color: var(--neutal-900);
+    margin: 0px;
+}
+
+.serviceList{
+    list-style: none;
+    margin: 0px;
+    padding: 0px;
+    width: 100%;
+}
+
+.imageWrapper{
+    width: 100%;
+    @include desktop{
+        max-width: 50%;
+    }
+}
+
+.resizableImage{
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+}
+
+.serviceWrapper{
+    @include flex(row, nowrap);
+    align-items: center;
+    gap: 12px;
+}
+
+.serviceInfo{
+    color: var(--neutral-600);
+}
+
+.formWrapper{
+    @include flex(column, nowrap);
+    gap: 16px;
+    width: 100%;
+
+    @include tablet{
+        @include flex(row, nowrap);
+    }
+
+}
+
+.form{
+    @include flex(column, nowrap);
+    gap: 16px;
+
+    @include tablet{
+        @include flex(row, nowrap);
+    }
+}
+
+
+.button{
+    width: 100%;
+    @include small-text;
+    font-weight: 500;
+
+    @include tablet{
+        width: auto;
+        padding: 10px 16px;
+    }
+}
+
+.infoIcon{
+    margin-left: auto;
+}

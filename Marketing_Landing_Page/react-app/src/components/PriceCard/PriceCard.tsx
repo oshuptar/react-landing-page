@@ -92,7 +92,7 @@ function PriceCard({ type, cardData, plan }: PriceCardProps) {
       {type === "primary" ? (
         <div className={styles.buttonWrapper}>
           <Button
-            type="primary"
+            buttonType="primary"
             size="small"
             className={cn(styles.button, styles.primary)}
           >
@@ -100,7 +100,11 @@ function PriceCard({ type, cardData, plan }: PriceCardProps) {
           </Button>
         </div>
       ) : (
-        <Button type="secondary" size="small" className={cn(styles.button)}>
+        <Button
+          buttonType="secondary"
+          size="small"
+          className={cn(styles.button)}
+        >
           Buy Now
         </Button>
       )}

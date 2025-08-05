@@ -1,22 +1,28 @@
-import type { HTMLAttributes } from "react";
+import type { ButtonHTMLAttributes } from "react";
 import cn from "classnames";
 import styles from "./Button.module.scss";
 
-interface ButtonProps extends HTMLAttributes<HTMLButtonElement> {
+interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   size: "small" | "large";
-  type: "primary" | "secondary" | "tertiary";
+  buttonType: "primary" | "secondary" | "tertiary";
   children: string;
 }
 
-function Button({ size, type, className, children, ...props }: ButtonProps) {
+function Button({
+  size,
+  buttonType,
+  className,
+  children,
+  ...props
+}: ButtonProps) {
   return (
     <button
       className={cn(styles.button, className, {
         [styles.small]: size === "small",
         [styles.large]: size === "large",
-        [styles.primary]: type === "primary",
-        [styles.secondary]: type === "secondary",
-        [styles.tertiary]: type === "tertiary",
+        [styles.primary]: buttonType === "primary",
+        [styles.secondary]: buttonType === "secondary",
+        [styles.tertiary]: buttonType === "tertiary",
       })}
       {...props}
     >

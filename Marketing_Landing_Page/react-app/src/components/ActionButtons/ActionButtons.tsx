@@ -14,10 +14,10 @@ function ActionButtons({ size }: ActionButtonsProps) {
         [styles.large]: size === "large",
       })}
     >
-      <Button type="secondary" size={size}>
+      <Button buttonType="secondary" size={size}>
         {"Learn More"}
       </Button>
-      <Button size={size} type="primary">
+      <Button size={size} buttonType="primary">
         {"See Pricing"}
       </Button>
     </div>

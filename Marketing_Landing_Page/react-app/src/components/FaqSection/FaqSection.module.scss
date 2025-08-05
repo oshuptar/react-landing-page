@@ -51,7 +51,15 @@
 }
 
 .link{
-    color: var(--indigo-700)
+    color: var(--indigo-700);
+
+    &:hover{
+        color: var(--indigo-800);
+    }
+
+    &:focus, &:focus-visible{
+        @include box-shadow;
+    }
 }
 
 .button{

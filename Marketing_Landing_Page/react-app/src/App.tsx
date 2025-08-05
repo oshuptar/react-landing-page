@@ -10,6 +10,7 @@ import { feature1, feature2, feature3 } from "./data/FeatureData";
 import { questions } from "./data/FaqData";
 import PricingSection from "./components/PricingSection/PricingSection";
 import FaqSection from "./components/FaqSection/FaqSection";
+import NewsettlerSection from "./components/NewsettlerSection/NewsettlerSection";
 
 function App() {
   return (
@@ -40,6 +41,7 @@ function App() {
         ></Feature>
         <PricingSection></PricingSection>
         <FaqSection questions={questions}></FaqSection>
+        <NewsettlerSection></NewsettlerSection>
       </Content>
       <Footer>
         <></>
