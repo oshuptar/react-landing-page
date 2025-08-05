@@ -1,0 +1,30 @@
+@import "../../scss/main.scss";
+
+.footerSection{
+    width: 100%;
+    @include flex(column, nowrap);
+    align-items: center;
+    justify-content: center;
+    padding: 96px 0px;
+    gap: 32px;
+}
+
+.findUsSection{
+    @include flex(column, nowrap);
+    width: 100%;
+    align-items: center;
+    gap: 16px;
+}
+
+.links{
+    @include flex(row, nowrap);
+    gap: 24px;
+}
+
+.license{
+    font-weight: 400;
+    line-height: 20px;
+    font-size: 14px;
+    color: var(--neutral-900);
+    margin: 0px;
+}

@@ -2,8 +2,9 @@ import styles from "./NewsettlerSection.module.scss";
 import Image from "../Image/Image";
 import Button from "../Button/Button";
 import Input from "../Input/Input";
+import type { HTMLAttributes } from "react";
 
-function NewsettlerSection() {
+function NewsettlerSection({ ...props }: HTMLAttributes<HTMLElement>) {
   const services = [
     {
       serviceInfo: "Exclusive access to new abstract images and collections",
@@ -20,7 +21,7 @@ function NewsettlerSection() {
   ];
 
   return (
-    <section className={styles.sectionWrapper}>
+    <section className={styles.sectionWrapper} {...props}>
       <div className={styles.infoSection}>
         <div className={styles.header}>
           <h3 className={styles.heading}>

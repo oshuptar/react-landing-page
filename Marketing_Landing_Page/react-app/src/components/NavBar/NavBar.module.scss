@@ -3,8 +3,15 @@
 .navBar{
     @include desktop{
         @include flex(row, nowrap);
-        gap: 32px;
         justify-content: left;
+    }
+
+    &.header{
+        gap: 32px;
+    }
+
+    &.footer{
+        gap:26px;
     }
 
     // @include tablet{
@@ -29,11 +36,20 @@
 }
 
 .link {
-    @include small-text;
     text-decoration: none;
     color: var(--neutral-600);
     transition: color 0.5s ease;
     padding: 0px 2px;
+
+    &.header {
+        @include small-text;
+    }
+
+    &.footer{
+        font-size: 14px;
+        line-height: 20px;
+        font-weight: 500;
+    }
 
     &:hover {
             color: var(--neutral-900);

@@ -21,6 +21,7 @@ function App() {
         <HeroSection></HeroSection>
         <LogoMarquee></LogoMarquee>
         <Feature
+          id="features"
           type={feature1.type}
           isReversed={feature1.isReversed}
           headingData={feature1.headingData}
@@ -40,14 +41,12 @@ function App() {
           cards={feature3.cards}
           imageData={feature3.imageData}
         ></Feature>
-        <PricingSection></PricingSection>
+        <PricingSection id="pricing"></PricingSection>
         <FaqSection questions={questions}></FaqSection>
-        <NewsettlerSection></NewsettlerSection>
-        <ContactSection></ContactSection>
+        <NewsettlerSection id="aboutUs"></NewsettlerSection>
+        <ContactSection id="contact"></ContactSection>
+        <Footer></Footer>
       </Content>
-      <Footer>
-        <></>
-      </Footer>
     </>
   );
 }

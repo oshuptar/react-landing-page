@@ -6,19 +6,39 @@ interface NavItem {
   ref: string;
 }
 
-function NavBar() {
-  const links: NavItem[] = [
+interface NavBarProps {
+  type: "header" | "footer";
+}
+
+function NavBar({ type }: NavBarProps) {
+  const headerLinks: NavItem[] = [
     { label: "Home", ref: "#" },
-    { label: "Features", ref: "#" },
-    { label: "Pricing", ref: "#" },
-    { label: "About Us", ref: "#" },
-    { label: "Contact", ref: "#" },
+    { label: "Features", ref: "#features" },
+    { label: "Pricing", ref: "#pricing" },
+    { label: "About Us", ref: "#aboutUs" },
+    { label: "Contact", ref: "#contact" },
   ];
 
+  const [_, ...footerLinks] = headerLinks;
+
+  const links = type === "header" ? headerLinks : footerLinks;
+
   return (
-    <nav className={cn(styles.navBar)}>
+    <nav
+      className={cn(styles.navBar, {
+        [styles.footer]: type === "footer",
+        [styles.header]: type === "header",
+      })}
+    >
       {links.map((item) => (
-        <a key={item.label} href={item.ref} className={styles.link}>
+        <a
+          key={item.label}
+          href={item.ref}
+          className={cn(styles.link, {
+            [styles.footer]: type === "footer",
+            [styles.header]: type === "header",
+          })}
+        >
           {item.label}
         </a>
       ))}

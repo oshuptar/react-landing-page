@@ -6,8 +6,9 @@ import Image from "../Image/Image";
 import type { ImageProps } from "../Image/Image";
 import type { HeadingData } from "../SectionHeader/SectionHeader";
 import SectionHeader from "../SectionHeader/SectionHeader";
+import type { HTMLAttributes } from "react";
 
-export interface FeatureProps {
+export interface FeatureProps extends HTMLAttributes<HTMLElement> {
   type: "grid-feature" | "image-feature";
   isReversed: boolean;
   headingData: HeadingData;
@@ -21,9 +22,10 @@ function Feature({
   imageData,
   headingData,
   cards,
+  ...props
 }: FeatureProps) {
   return (
-    <section className={styles.sectionWrapper}>
+    <section className={styles.sectionWrapper} {...props}>
       <SectionHeader
         headingData={headingData}
         captionVisibility="visible"

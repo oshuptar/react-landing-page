@@ -3,13 +3,14 @@ import Image from "../Image/Image";
 import Button from "../Button/Button";
 import Input from "../Input/Input";
 import TextArea from "../TextArea/TextArea";
+import type { HTMLAttributes } from "react";
 
 interface ContactInfo {
   icon: string;
   info: string;
 }
 
-function ContactSection() {
+function ContactSection({ ...props }: HTMLAttributes<HTMLElement>) {
   const contactInfo: ContactInfo[] = [
     {
       icon: "location-icon.svg",
@@ -26,7 +27,7 @@ function ContactSection() {
   ];
 
   return (
-    <section className={styles.sectionWrapper}>
+    <section className={styles.sectionWrapper} {...props}>
       <div className={styles.infoSection}>
         <div className={styles.header}>
           <h3 className={styles.heading}>Talk to our team</h3>

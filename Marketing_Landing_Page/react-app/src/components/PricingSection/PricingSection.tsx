@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type HTMLAttributes } from "react";
 import SectionHeader from "../SectionHeader/SectionHeader";
 import type { HeadingData } from "../SectionHeader/SectionHeader";
 import styles from "./PricingSection.module.scss";
@@ -6,7 +6,7 @@ import ToggleButtons from "../ToggleButtons/ToggleButtons";
 import type { PriceCardData } from "../PriceCard/PriceCard";
 import PriceCard from "../PriceCard/PriceCard";
 
-function PricingSection() {
+function PricingSection({ ...props }: HTMLAttributes<HTMLElement>) {
   const headingData: HeadingData = {
     caption: "Pricing Tiers",
     heading: "Fit for all your needs",
@@ -58,7 +58,7 @@ function PricingSection() {
   const [plan, setPlan] = useState<"monthly" | "annually">("monthly"); // sets the toggle state
 
   return (
-    <section className={styles.sectionWrapper}>
+    <section className={styles.sectionWrapper} {...props}>
       <div className={styles.header}>
         <SectionHeader
           headingData={headingData}
