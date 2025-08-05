@@ -1,0 +1,61 @@
+@import "../../scss/main.scss";
+
+.counterWrapper{
+    @include flex(row, nowrap);
+    justify-content: flex-end;
+
+    &.error{
+        justify-content: space-between;
+    }
+}
+
+.errorMessage{
+    color: var(--error-color);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    margin: 0px;
+}
+
+.textAreaWrapper{
+    width: 100%;
+
+    &:has(textArea:disabled){
+        background-color: var(--neutral-50);
+    }
+}
+
+.textArea{
+    border: none;
+    resize: none;
+    width: 100%;
+    border: 1px solid var(--neutral-200);
+    background-color: var(--neutral-50);
+    border-radius: 8px;
+    padding: 12px 14px;
+
+    &:disabled{
+        color: var(--neutral-400);
+    }
+
+    &:invalid{
+        border: 1px solid rgba(252, 165, 165, 1);
+        outline: none;
+    }
+
+    &:invalid:focus, &:invalid:focus-visible{
+        @include error-shadow;
+    }
+}
+
+.charCounter{
+    margin: 0px;
+    color: rgba(115, 115, 115, 1);
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+
+    &.error{
+        color: var(--error-color);
+    }
+}

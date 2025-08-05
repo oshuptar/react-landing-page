@@ -11,6 +11,7 @@ import { questions } from "./data/FaqData";
 import PricingSection from "./components/PricingSection/PricingSection";
 import FaqSection from "./components/FaqSection/FaqSection";
 import NewsettlerSection from "./components/NewsettlerSection/NewsettlerSection";
+import ContactSection from "./components/ContactSection/ContactSection";
 
 function App() {
   return (
@@ -42,6 +43,7 @@ function App() {
         <PricingSection></PricingSection>
         <FaqSection questions={questions}></FaqSection>
         <NewsettlerSection></NewsettlerSection>
+        <ContactSection></ContactSection>
       </Content>
       <Footer>
         <></>

@@ -1,9 +1,9 @@
-import { useState } from "react";
+import { useState, type HTMLAttributes } from "react";
 import styles from "./Input.module.scss";
 import Image from "../Image/Image";
 import cn from "classnames";
 
-export interface InputProps {
+export interface InputProps extends HTMLAttributes<HTMLInputElement> {
   type: string;
   hint: string;
   placeholder: string;
@@ -33,6 +33,7 @@ function Input({ type, hint, placeholder, errorMessage }: InputProps) {
             if (error) setError(false);
           }}
           onInvalidCapture={(e) => e.preventDefault()}
+          required
         ></input>
         <Image
           source={error ? "/icons/error-info-icon.svg" : "/icons/info-icon.svg"}
