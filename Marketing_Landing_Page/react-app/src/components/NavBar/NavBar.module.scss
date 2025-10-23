@@ -1,4 +1,4 @@
-@import "../../scss/mixins";
+@use "../../scss/main" as *;
 
 .navBar{
     @include desktop{

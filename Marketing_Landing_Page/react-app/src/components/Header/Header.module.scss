@@ -1,19 +1,22 @@
-@import "../../scss/main";
-
+@use "../../scss/main" as *;
 .header{
     @include flex(row, nowrap);
     justify-content: center;
     width: 100%;
+    padding: 34px 32px 16px 32px;
+
     @include desktop{
         padding: 16px 112px 0px 112px;
     }
 }
 
 .headerContent {
+    @include flex(row, nowrap);
+    width: 100%;
+    justify-content: space-between;
+
     @include desktop {
         width: 100%;
-        @include flex(row, nowrap);
-        justify-content: space-between;
         gap: 96px;
         padding: 12px 0px;
         align-items: center;
@@ -23,6 +26,7 @@
 .hamburgerButton {
     border: none;
     color: var(--neutral-600);
+    background-color: transparent;
 
     @include desktop {
         display: none;
@@ -32,4 +36,3 @@
         @include focus-shadow;
     }
 }
-

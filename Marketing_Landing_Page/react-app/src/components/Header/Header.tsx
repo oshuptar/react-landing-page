@@ -16,6 +16,7 @@ function Header() {
     <header className={styles.header}>
       <div className={styles.headerContent}>
         <Logo></Logo>
+
         <NavBar type="header"></NavBar>
         <ActionButtons size="small"></ActionButtons>
 

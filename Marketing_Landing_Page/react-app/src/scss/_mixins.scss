@@ -1,13 +1,13 @@
-@import "./variables";
+@use "variables";
 
 @mixin tablet{
-    @media screen and (min-width: $tablet-min){
+    @media screen and (min-width: variables.$tablet-min){
         @content
     }
 };
 
 @mixin desktop{
-    @media screen and (min-width: $desktop-min){
+    @media screen and (min-width: variables.$desktop-min){
         @content
     }
 };
@@ -101,4 +101,3 @@
             0px 0px 0px 1px rgba(217, 45, 32, 1);
         transition: box-shadow 0.3s ease;
 }
-

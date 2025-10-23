@@ -1,4 +1,4 @@
-@import "../../scss/main.scss";
+@use "../../scss/main" as *;
 
 .button
 {
@@ -66,6 +66,5 @@ button:disabled {
     box-shadow:none;
     background-color: var(--white);
 }
-
 
 

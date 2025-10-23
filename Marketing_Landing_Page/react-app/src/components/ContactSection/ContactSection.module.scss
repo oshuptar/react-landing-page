@@ -1,8 +1,10 @@
-@import "../../scss/main.scss";
+@use "../../scss/main" as *;
 
 .sectionWrapper{
     @include sectionWrapper;
-    align-items: baseline;
+    &{
+        align-items: baseline;
+    }
     @include desktop{
         @include flex(row, nowrap);
     }
@@ -81,7 +83,10 @@
     @include tablet{
         @include flex(row, nowrap);
     }
+
+    &{
     gap: 32px;
+    }
 }
 
 .formEntry{
